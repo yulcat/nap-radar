@@ -1,0 +1,1 @@
+{"name":"낮잠 레이더 — 쌍둥이 웨이크윈도우","short_name":"낮잠 레이더","description":"신생아 쌍둥이의 적정 수면 타이밍을 알려주는 Wake Window 타이머","start_url":"/nap-radar/","display":"standalone","background_color":"#0f0e1a","theme_color":"#1e1b4b","lang":"en","scope":"/nap-radar/","orientation":"portrait","icons":[{"src":"favicon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
